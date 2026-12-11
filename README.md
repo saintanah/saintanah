@@ -8,7 +8,7 @@
 </div>
 </p>
 <div align="center">
-<a href="https://rentry.co/paulpats"><span style="text-align:center">ʀᴇɴᴛʀʏ</span></a>　 　 　 <a href="https://saintana.atabook.org/"><span style="text-align:center">ᴀᴛᴀʙᴏᴏᴋ</span></a>　 　 　 <a href="https://rentry.co/stsaintana"><span style="text-align:center">ᴘᴛ ɪɴғᴏ
+<a href="https://rentry.co/mccullough"><span style="text-align:center">ʀᴇɴᴛʀʏ</span></a>　 　 　 <a href="https://saintana.atabook.org/"><span style="text-align:center">ᴀᴛᴀʙᴏᴏᴋ</span></a>　 　 　 <a href="https://rentry.co/stsaintana"><span style="text-align:center">ᴘᴛ ɪɴғᴏ
 </span></a> 
 </div>
 <br>
