@@ -1,6 +1,5 @@
 <a href="https://hits.sh/github.com/saintanah/"><img alt="Hits" src="https://hits.sh/github.com/saintanah.svg?style=plastic&label=%F0%93%86%99&color=0b1f16&labelColor=223e2d"/></a>
 </div>
-<br>
 </p>
 <div align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&pause=500&color=A2CAB0&center=true&vCenter=true&width=435&lines=Bittersweet..;You're+gonna+be+the+death+of+me;I+don't+want+you%2C+but+I+need+you;I+love+you+and+hate+you+at+the+very+same+time" alt="Typing SVG" /></a>
